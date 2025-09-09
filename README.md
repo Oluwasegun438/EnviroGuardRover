@@ -2,7 +2,7 @@
 Complete Esp32 code 
 # EnviroGuard Rover 🚗🌍
 
-An ESP32-powered smart rover** that combines **obstacle avoidance**, **toxic gas detection**, and **human presence monitoring.  
+An ESP32-powered smart rover that combines obstacle avoidance, toxic gas detection, and human presence monitoring.  
 It displays real-time environment data on an LCD and triggers a buzzer alarm when hazards are detected, making it suitable for safety-critical environments.
 
 
